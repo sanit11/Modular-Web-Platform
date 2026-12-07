@@ -18,13 +18,16 @@ The application is built on a classic Client-Server architecture, without depend
 4. Technologies and standards implemented
 
 • HTML5 (HyperText Markup Language):
-Used for semantic structuring of content (<header>, <nav>, <section>, <footer>), integration of multimedia elements, interactive forms with native validation and external geolocation components (<iframe> dual for 2D and 3D/Satellite cartographic visualization).
+  Used for semantic structuring of content, integration of multimedia elements, interactive forms with native validation and external geolocation   components (<iframe> dual for 2D and 3D/Satellite cartographic visualization).
 
-• CSS3 (Cascading Style Sheets): Implemented in a single file (style.css) using modern layout techniques (CSS Grid and Flexbox), fully Responsive design (adaptable on desktop, tablet and mobile through @media rules), fluid visual transitions, on-page search highlighting system and fixed UI components (floating quick navigation button and modular cookie consent banner).
+• CSS3 (Cascading Style Sheets): 
+  Implemented in a single file (style.css) using modern layout techniques (CSS Grid and Flexbox), fully Responsive design (adaptable on desktop, tablet and mobile through @media rules), fluid visual transitions, on-page search highlighting system and fixed UI components (floating quick navigation button and modular cookie consent banner).
 
-• PHP (Hypertext Preprocessor): Used on the server side for processing HTTP POST requests, strict filtering of input data (protection against XSS and Email Header Injection attacks via strip_tags, htmlspecialchars and email format validation filters), as well as mandatory GDPR consent verification.
+• PHP (Hypertext Preprocessor): 
+  Used on the server side for processing HTTP POST requests, strict filtering of input data (protection against XSS and Email Header Injection attacks via strip_tags, htmlspecialchars and email format validation filters), as well as mandatory GDPR consent verification.
 
-• Native SMTP protocol via Sockets (fsockopen): The application integrates its own function for direct communication with the mail server via PHP sockets, without third-party libraries. It supports SSL (port 465) and TLS/STARTTLS (port 587) encrypted connections, Base64-encoded AUTH LOGIN authentication, UTF-8 encoding of headers and validation according to the SMTP RFC standard.
+• Native SMTP protocol via Sockets (fsockopen): 
+  The application integrates its own function for direct communication with the mail server via PHP sockets, without third-party libraries. It supports SSL (port 465) and TLS/STARTTLS (port 587) encrypted connections, Base64-encoded AUTH LOGIN authentication, UTF-8 encoding of headers and validation according to the SMTP RFC standard.
 
 5. Main developed functionalities
 
