@@ -1,0 +1,1059 @@
+/* Resetare și stiluri de bază */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* Container central */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Header unificat cu poza încadrată exact pe tot fundalul */
+/* Header încadrat la aceeași lățime cu restul conținutului */
+/* Header încadrat la aceeași lățime cu restul conținutului */
+.main-header {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    color: #fff;
+    border-radius: 0 0 8px 8px;
+    overflow: hidden;
+}
+
+
+
+/* Bara de navigare peste banner */
+/* Bara de navigare solidă deasupra imaginii */
+.navbar {
+    background-color: #1e293b;
+    padding: 1rem 0;
+    border-bottom: 3px solid #f97316;
+}
+
+
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #f97316;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #fff;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: #f8fafc;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #f97316;
+}
+
+/* Conținutul text din interiorul header-ului */
+/* Imaginea de fundal coborâtă exact sub meniu */
+/* Imaginea de fundal cu umbră redusă (30%) pentru culori mai luminoase */
+.hero-content {
+    background-image: linear-gradient(rgba(30, 41, 59, 0.30), rgba(30, 41, 59, 0.35)), url('img/banner-principal.jpg');
+    background-color: #1e293b;
+    background-size: 100% 100%;
+    background-position: center center;
+    background-repeat: no-repeat;
+    text-align: center;
+    padding: 60px 20px;
+    min-height: 340px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+
+/* Caseta discretă pentru lizibilitate maximă pe fundal luminos */
+.hero-content .container {
+    background-color: rgba(15, 23, 42, 0.45);
+    backdrop-filter: blur(3px);
+    padding: 30px 25px;
+    border-radius: 10px;
+    max-width: 820px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.hero-content h1 {
+    font-size: 2.4rem;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 1rem;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.75);
+}
+
+.hero-content p {
+    font-size: 1.15rem;
+    font-weight: 500;
+    margin-bottom: 1.8rem;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    color: #ffffff;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.8);
+}
+
+/* Butoane */
+.btn {
+    display: inline-block;
+    background-color: #f97316;
+    color: #fff;
+    padding: 12px 30px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #ea580c;
+}
+
+.btn-full {
+    width: 100%;
+}
+
+/* Secțiuni generale */
+section {
+    padding: 60px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 40px;
+    color: #1e293b;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: #f97316;
+    margin: 10px auto 0;
+}
+
+/* Secțiunea Servicii */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.service-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border-top: 4px solid #f97316;
+    transition: transform 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-card h3 {
+    margin-bottom: 15px;
+    color: #1e293b;
+}
+
+
+
+
+
+/* Secțiunea Despre Noi */
+/* Stiluri pentru lista obiectelor de activitate din secțiunea Despre Noi */
+/* Secțiunea Despre Noi - Text sus și cele 4 căsuțe stat-box orizontal jos */
+.about-content {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.about-text {
+    width: 100%;
+}
+
+.about-stats {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* Pe tablete se așază câte 2 pe rând, iar pe telefon câte 1 */
+@media (max-width: 900px) {
+    .about-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .about-stats {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+
+
+
+
+
+
+.about-activities-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 8px 20px;
+    margin: 15px 0 20px;
+    padding-left: 0;
+}
+
+.about-activities-list li {
+    position: relative;
+    padding-left: 20px;
+    font-size: 0.94rem;
+    color: #334155;
+    line-height: 1.45;
+}
+
+.about-activities-list li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #f97316;
+    font-weight: bold;
+}
+
+.about-closing {
+    font-weight: 500;
+    color: #1e293b;
+    background-color: #f8fafc;
+    padding: 15px;
+    border-left: 4px solid #f97316;
+    border-radius: 4px;
+}
+
+
+
+
+.stat-box {
+    background-color: #1e293b;
+    color: #fff;
+    padding: 25px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.stat-box h4 {
+    font-size: 2rem;
+    color: #f97316;
+}
+
+/* Secțiunea Galerie Foto */
+.gallery {
+    background-color: #f1f5f9;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.gallery-item {
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    background-color: #1e293b;
+    height: 250px;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+.gallery-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(30, 41, 59, 0.95));
+    color: #fff;
+    padding: 20px 15px 15px;
+}
+
+.gallery-caption h4 {
+    color: #f97316;
+    font-size: 1.1rem;
+    margin-bottom: 3px;
+}
+
+.gallery-caption p {
+    font-size: 0.9rem;
+    color: #e2e8f0;
+}
+
+/* Secțiunea Contact */
+.contact-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.contact-info, .contact-form {
+    flex: 1;
+    min-width: 300px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.contact-info h3, .contact-form h3 {
+    margin-bottom: 20px;
+    color: #1e293b;
+}
+
+.contact-info p {
+    margin-bottom: 15px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+.form-group textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+/* Footer pe 3 coloane + Social Media */
+/* Header pagini secundare încadrat la aceeași lățime */
+.subpage-header {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color: #1e293b;
+    border-radius: 0 0 8px 8px;
+}
+
+/* Footer încadrat la aceeași lățime cu restul conținutului */
+footer {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto 0;
+    background-color: #1e293b;
+    color: #cbd5e1;
+    padding: 50px 0 25px;
+    border-radius: 8px 8px 0 0;
+}
+
+
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    text-align: left;
+}
+
+.footer-col h4 {
+    color: #f97316;
+    font-size: 1.15rem;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.footer-col p {
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+    color: #cbd5e1;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #cbd5e1;
+    font-size: 0.95rem;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: #f97316;
+    text-decoration: underline;
+}
+
+.anpc-badges {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+}
+
+.anpc-badges img {
+    max-width: 220px;
+    height: auto;
+    border-radius: 4px;
+    background-color: #fff;
+    padding: 3px;
+    transition: transform 0.2s;
+}
+
+.anpc-badges img:hover {
+    transform: scale(1.03);
+}
+
+/* Linie orizontală de separare */
+.footer-divider {
+    border: 0;
+    height: 1px;
+    background-color: #334155;
+    margin: 35px 0 25px;
+}
+
+/* Partea de jos a footer-ului (Copyright + Social Media) */
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 0.9rem;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+.social-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    background-color: #334155;
+    color: #fff;
+    border-radius: 50%;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.social-links a:hover {
+    background-color: #f97316;
+    transform: translateY(-3px);
+}
+
+/* Responsive pentru mobil */
+@media (max-width: 768px) {
+    .main-header {
+        background-size: cover;
+        min-height: 450px;
+    }
+    .navbar .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+    .hero-content {
+        padding: 50px 15px 60px;
+    }
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .anpc-badges {
+        align-items: center;
+    }
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+
+/* Actualizare card servicii pentru alinierea link-ului jos */
+.service-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.read-more {
+    display: inline-block;
+    margin-top: 18px;
+    color: #f97316;
+    font-weight: bold;
+    font-size: 0.95rem;
+    transition: color 0.3s, transform 0.2s;
+}
+
+.read-more:hover {
+    color: #ea580c;
+    transform: translateX(4px);
+}
+
+/* Caseta de apel la acțiune (CTA) din paginile de servicii */
+.service-cta-box {
+    background-color: #f1f5f9;
+    border-left: 4px solid #f97316;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 6px;
+}
+
+.service-cta-box h3 {
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.service-cta-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.btn-secondary {
+    display: inline-block;
+    background-color: #1e293b;
+    color: #fff;
+    padding: 12px 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.btn-secondary:hover {
+    background-color: #334155;
+}
+
+
+
+.footer-col p a {
+    color: #cbd5e1;
+    transition: color 0.3s;
+}
+
+.footer-col p a:hover {
+    color: #f97316;
+    text-decoration: underline;
+}
+
+
+
+/* Bara de căutare din Header */
+.header-search {
+    display: flex;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 25px;
+    padding: 4px 6px 4px 14px;
+    transition: border-color 0.3s, background-color 0.3s;
+}
+
+.header-search:focus-within {
+    background-color: rgba(30, 41, 59, 0.95);
+    border-color: #f97316;
+}
+
+.header-search input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #fff;
+    font-size: 0.9rem;
+    width: 150px;
+    font-family: inherit;
+}
+
+.header-search input::placeholder {
+    color: #cbd5e1;
+}
+
+.header-search button {
+    background-color: #f97316;
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.header-search button:hover {
+    background-color: #ea580c;
+}
+
+/* Efect vizual la găsirea unui rezultat */
+.search-highlight {
+    outline: 3px solid #f97316;
+    box-shadow: 0 0 20px rgba(249, 115, 22, 0.45);
+    transition: outline 0.3s, box-shadow 0.3s;
+}
+
+/* Ajustare pe mobil */
+@media (max-width: 900px) {
+    .navbar .container {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+    .header-search input {
+        width: 180px;
+    }
+}
+
+
+
+/* Buton plutitor Înapoi la meniu */
+.back-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #f97316;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    z-index: 999;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+    transition: opacity 0.3s, visibility 0.3s, transform 0.3s, background-color 0.3s;
+}
+
+.back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.back-to-top:hover {
+    background-color: #ea580c;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+    .back-to-top {
+        bottom: 15px;
+        right: 15px;
+        padding: 8px 14px;
+        font-size: 0.85rem;
+    }
+}
+
+
+
+/* Secțiunea Hartă Google Maps pe 2 Coloane (Stânga 3D / Dreapta 2D) */
+.maps-dual-wrapper {
+    margin-top: 40px;
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    border-top: 4px solid #f97316;
+}
+
+.maps-dual-header {
+    background-color: #1e293b;
+    color: #fff;
+    padding: 20px 25px;
+    text-align: center;
+}
+
+.maps-dual-header h4 {
+    color: #f97316;
+    font-size: 1.15rem;
+    margin-bottom: 4px;
+}
+
+.maps-dual-header p {
+    font-size: 0.9rem;
+    color: #cbd5e1;
+}
+
+.maps-two-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+    background-color: #f8fafc;
+}
+
+.map-col {
+    background-color: #fff;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+.map-col-title {
+    background-color: #334155;
+    color: #fff;
+    padding: 10px 15px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-align: center;
+    border-bottom: 2px solid #f97316;
+}
+
+.map-col iframe {
+    display: block;
+    width: 100%;
+    height: 380px;
+}
+
+/* Pe telefonul mobil cele 2 hărți se așază una sub alta */
+@media (max-width: 768px) {
+    .maps-two-columns {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+    .map-col iframe {
+        height: 300px;
+    }
+}
+
+
+
+/* Subtitlu sub titlul secțiunii */
+.section-subtitle {
+    text-align: center;
+    max-width: 720px;
+    margin: -25px auto 40px;
+    color: #475569;
+    font-size: 1.05rem;
+}
+
+/* Evidențiere discretă pentru cardul Locuri de Muncă */
+.service-card.card-highlight {
+    background-color: #fff7ed;
+    border-top-color: #1e293b;
+}
+
+
+/* Banner Informare Cookies (GDPR) */
+.cookie-banner {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: #1e293b;
+    color: #e2e8f0;
+    border-top: 3px solid #f97316;
+    box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.25);
+    padding: 18px 20px;
+    z-index: 1100;
+    display: none;
+}
+
+.cookie-banner.visible {
+    display: block;
+}
+
+.cookie-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.cookie-text {
+    flex: 1;
+    min-width: 280px;
+}
+
+.cookie-text h4 {
+    color: #f97316;
+    font-size: 1.05rem;
+    margin-bottom: 5px;
+}
+
+.cookie-text p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: #cbd5e1;
+}
+
+.cookie-text a {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.cookie-text a:hover {
+    color: #f97316;
+}
+
+/* Panou opțiuni detaliate */
+.cookie-settings-panel {
+    display: none;
+    margin-top: 12px;
+    padding: 12px 15px;
+    background-color: #0f172a;
+    border-radius: 6px;
+    border: 1px solid #334155;
+}
+
+.cookie-settings-panel.open {
+    display: block;
+}
+
+.cookie-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.88rem;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+.cookie-option:last-child {
+    margin-bottom: 0;
+}
+
+.cookie-option input[type="checkbox"] {
+    accent-color: #f97316;
+    width: 16px;
+    height: 16px;
+}
+
+/* Butoane acțiune Cookies */
+.cookie-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.cookie-btn {
+    padding: 10px 18px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.cookie-btn-primary {
+    background-color: #f97316;
+    color: #fff;
+    border: 1px solid #f97316;
+}
+
+.cookie-btn-primary:hover {
+    background-color: #ea580c;
+}
+
+.cookie-btn-secondary {
+    background-color: #334155;
+    color: #fff;
+    border: 1px solid #475569;
+}
+
+.cookie-btn-secondary:hover {
+    background-color: #475569;
+}
+
+.cookie-btn-outline {
+    background-color: transparent;
+    color: #cbd5e1;
+    border: 1px solid #64748b;
+}
+
+.cookie-btn-outline:hover {
+    border-color: #fff;
+    color: #fff;
+}
+
+@media (max-width: 768px) {
+    .cookie-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .cookie-actions {
+        width: 100%;
+    }
+    .cookie-btn {
+        flex: 1;
+        text-align: center;
+    }
+}
+
+
+
+/* Stil bifă acord GDPR în formularul de contact */
+.form-gdpr {
+    margin-top: 5px;
+    margin-bottom: 20px;
+}
+
+.gdpr-checkbox-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 0.88rem;
+    font-weight: 400;
+    color: #475569;
+    line-height: 1.45;
+    cursor: pointer;
+}
+
+.gdpr-checkbox-label input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin-top: 2px;
+    accent-color: #f97316;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+.gdpr-checkbox-label a {
+    color: #1e293b;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.gdpr-checkbox-label a:hover {
+    color: #f97316;
+}
+
+
+
+/* Integrare mozaic în .service-card */
+.service-card {
+    padding: 0; /* Elimină spațiul interior ca poza să atingă marginile cardului */
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.service-mosaic {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background-color: #f0f2f5;
+}
+
+.service-mosaic img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.35s ease;
+}
+
+.service-card:hover .service-mosaic img {
+    transform: scale(1.04);
+}
+
+.service-card-body {
+    padding: 24px; /* Păstrează spațierea interioară pentru titlu, text și buton */
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.service-card-body .read-more {
+    margin-top: auto; /* Aliniază toate link-urile "Citește mai departe" la aceeași înălțime */
+}
