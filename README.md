@@ -42,11 +42,12 @@ The application is built on a classic Client-Server architecture, without depend
 6. Inventory of the 18 component files of the project
 
 The source package contains 18 original, anonymized files:
+
 • HTML5 pages (14 files): index.html, despre-noi.html, servicii.html, constructii.html, renovari.html, instalatii.html, finisaje.html, amenajari.html, consultenta.html, cariere.html, contact.html, politica-confidentialitate.html, politica-cookies.html, termeni-conditii.html / confirmare.html.
+
 • CSS3 Stylesheet (1 file): style.css (full visual architecture and responsive rules).
+
 • PHP Back-End Script (1 file): send.php (form processing, security and native SMTP client).
 
 • SEO configuration files (2 files): robots.txt and sitemap.xml.
-
-
 
