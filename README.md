@@ -17,7 +17,8 @@ The application is built on a classic Client-Server architecture, without depend
 
 4. Technologies and standards implemented
 
-• HTML5 (HyperText Markup Language): Used for semantic structuring of content (<header>, <nav>, <section>, <footer>), integration of multimedia elements, interactive forms with native validation and external geolocation components (<iframe> dual for 2D and 3D/Satellite cartographic visualization).
+• HTML5 (HyperText Markup Language):
+Used for semantic structuring of content (<header>, <nav>, <section>, <footer>), integration of multimedia elements, interactive forms with native validation and external geolocation components (<iframe> dual for 2D and 3D/Satellite cartographic visualization).
 
 • CSS3 (Cascading Style Sheets): Implemented in a single file (style.css) using modern layout techniques (CSS Grid and Flexbox), fully Responsive design (adaptable on desktop, tablet and mobile through @media rules), fluid visual transitions, on-page search highlighting system and fixed UI components (floating quick navigation button and modular cookie consent banner).
 
