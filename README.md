@@ -14,7 +14,6 @@ The application is built on a classic Client-Server architecture, without depend
 • SEO indexing and structuring level: Includes dedicated files for search engines (robots.txt and sitemap.xml), optimized for web crawlers and the semantic hierarchy of the 14 pages of the platform.
 
 4. Technologies and standards implemented
-
 • HTML5 (HyperText Markup Language):
   Used for semantic structuring of content, integration of multimedia elements, interactive forms with native validation and external geolocation   components (<iframe> dual for 2D and 3D/Satellite cartographic visualization).
 
